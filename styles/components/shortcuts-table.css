@@ -1,0 +1,276 @@
+/* ============================================================
+   Cercador i taules de dreceres de teclat
+   ============================================================ */
+
+.search-box {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 1.25rem;
+  background: var(--card);
+  color: var(--text);
+  min-height: 44px;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-bottom: 1.75rem;
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  min-width: 0;
+  border-collapse: collapse;
+  background: var(--card);
+  border: 1px solid var(--border);
+  margin-bottom: 0;
+}
+
+th, td {
+  padding: clamp(0.65rem, 2vw, 0.8rem) clamp(0.75rem, 2.5vw, 1rem);
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  font-size: clamp(0.88rem, 2.4vw, 0.96rem);
+}
+
+th {
+  background: #f1f5f9;
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #475569;
+  white-space: nowrap;
+}
+
+kbd {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 0.15rem 0.45rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #0f172a;
+  box-shadow: 0 1px 0 #cbd5e1;
+  white-space: nowrap;
+}
+
+/* Pestanya «Botons de FonemaLAB» */
+.btn-chip {
+  display: inline-block;
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  border-radius: 6px;
+  padding: 0.15rem 0.5rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* Filtre d'activitats (desplegable amb caselles) de la pestanya «Botons de FonemaLAB» */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex: 1 1 280px;
+  max-width: 560px;
+  min-width: 0;
+}
+
+/* Desplegable + botó «Neteja (N)» al costat, com a «Versions antigues» */
+.filter-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.multi-select {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.filter-clear {
+  flex-shrink: 0;
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 0.45rem 0.75rem;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+  min-height: 44px;
+}
+
+.filter-clear:hover {
+  background: #fee2e2;
+}
+
+.filter-clear[hidden] {
+  display: none;
+}
+
+.filter-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #475569;
+}
+
+.multi-select > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  min-height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+  font-size: 1rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.multi-select > summary::-webkit-details-marker {
+  display: none;
+}
+
+.multi-select > summary::after {
+  content: '▾';
+  flex-shrink: 0;
+  color: var(--muted);
+}
+
+.multi-select[open] > summary::after {
+  content: '▴';
+}
+
+.multi-select-value {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.multi-select-panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  margin-top: 0.25rem;
+  padding: 0.5rem;
+  max-height: min(60vh, 420px);
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.15);
+}
+
+.multi-select-group {
+  margin: 0.5rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.multi-select-group legend {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #475569;
+}
+
+.multi-select-option {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.5rem;
+  min-height: 44px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.multi-select-option:hover {
+  background: #f1f5f9;
+}
+
+.multi-select-option input {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  /* Taula de dreceres per activitat: cada fila es converteix en una targeta */
+  .table-responsive:has(.table-stack) {
+    overflow-x: visible;
+  }
+
+  .table-stack,
+  .table-stack tbody,
+  .table-stack tr,
+  .table-stack td {
+    display: block;
+    width: 100%;
+  }
+
+  .table-stack {
+    border: none;
+    background: transparent;
+  }
+
+  .table-stack thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+  }
+
+  .table-stack tr {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 0.75rem;
+    padding: 0.35rem 0;
+  }
+
+  .table-stack td {
+    display: block;
+    border-bottom: none;
+    padding: 0.35rem 0.9rem;
+    overflow-wrap: anywhere;
+  }
+
+  .table-stack td::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 0.1rem;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: var(--muted);
+  }
+}

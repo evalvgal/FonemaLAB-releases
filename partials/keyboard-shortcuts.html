@@ -1,0 +1,68 @@
+<div class="filter-bar">
+  <div class="filter-field">
+    <span class="filter-label" id="shortcut-mode-label">Filtra per mode</span>
+    <div class="filter-controls">
+      <details class="multi-select" id="shortcut-mode-filter">
+        <summary aria-labelledby="shortcut-mode-label shortcut-mode-summary">
+          <span class="multi-select-value" id="shortcut-mode-summary">Tots els modes</span>
+        </summary>
+        <div class="multi-select-panel">
+          <!-- Els modes (caselles) es generen a partir de les files de la taula -->
+        </div>
+      </details>
+      <button type="button" class="filter-clear" id="shortcut-mode-clear" hidden>Neteja (0)</button>
+    </div>
+  </div>
+  <div class="filter-chips" id="shortcut-mode-chips" role="group" aria-label="Filtres seleccionats" hidden></div>
+</div>
+
+<h3 style="margin-bottom: 0.75rem;">Dreceres generals (tota l'aplicació)</h3>
+<div class="table-responsive">
+  <table class="shortcut-table">
+    <thead>
+      <tr>
+        <th style="width: 28%;">Tecla</th>
+        <th>Funció</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><kbd>F11</kbd></td>
+        <td>Activa o desactiva el mode de <strong>pantalla completa</strong> (ideal per a pissarres digitals o tauletes). <em>(En alguns portàtils pot ser necessari prémer <kbd>Fn</kbd> + <kbd>F11</kbd>)</em>.</td>
+      </tr>
+      <tr>
+        <td>Qualsevol lletra (a-z, incloses à, è, é, í, ï, ò, ó, ú, ü, ç)</td>
+        <td>Reprodueix el so corresponent i anima la boca, igual que si es prems el botó. Les tecles <kbd>k</kbd> i <kbd>q</kbd> es tracten com a C/K, i <kbd>y</kbd> com a I.</td>
+      </tr>
+      <tr>
+        <td>Dues tecles seguides (en menys de mig segon)</td>
+        <td>Forma un dígraf o un grup consonàntic: <kbd>n</kbd> + <kbd>y</kbd> genera NY, <kbd>p</kbd> + <kbd>l</kbd> genera PL, <kbd>t</kbd> + <kbd>x</kbd> genera TX, etc. Mentre s'espera la segona lletra, la pantalla mostra la lletra acumulada.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h3 style="margin-bottom: 0.75rem;">Dreceres per mode</h3>
+<div class="table-responsive">
+  <table class="shortcut-table table-stack" id="apps-shortcut-table">
+    <thead>
+      <tr>
+        <th style="width: 26%;">Mode</th>
+        <th style="width: 26%;">Tecla</th>
+        <th>Funció</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td data-label="Mode">Mode 1 — So i Combinació</td><td data-label="Tecla">Qualsevol lletra</td><td data-label="Funció">Selecciona i reprodueix el fonema (vocal o consonant), amb el mateix efecte que el botó corresponent.</td></tr>
+      <tr><td data-label="Mode">Mode 1 — So i Combinació</td><td data-label="Tecla">Dues tecles seguides</td><td data-label="Funció">Genera el dígraf català o el grup consonàntic i encadena l'animació articulatòria en dues fases.</td></tr>
+
+      <tr><td data-label="Mode">Mode 2 — Paraules completes</td><td data-label="Tecla"><kbd>Espai</kbd> (barra espaiadora)</td><td data-label="Funció">Avança al so següent de la paraula pas a pas, amb el mateix efecte que el botó «Següent (Espai)».</td></tr>
+      <tr><td data-label="Mode">Mode 2 — Paraules completes</td><td data-label="Tecla"><kbd>Enter</kbd> (dins del camp de text)</td><td data-label="Funció">Prepara la paraula escrita i genera la seqüència de sons, amb el mateix efecte que el botó «Preparar».</td></tr>
+      <tr><td data-label="Mode">Mode 2 — Paraules completes</td><td data-label="Tecla">Qualsevol lletra (fora del camp de text)</td><td data-label="Funció">Reprodueix el fonema corresponent, útil per repassar sons concrets mentre es treballa la paraula.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="note">
+  <strong>Nota:</strong> les combinacions amb <kbd>Ctrl</kbd>, <kbd>Alt</kbd>, <kbd>Maj</kbd> o la tecla Windows no s'intercepten, de manera que les dreceres habituals del sistema (per exemple, <kbd>Ctrl</kbd> + <kbd>Z</kbd>) continuen funcionant amb normalitat. El camp de text del Mode 2 manté el comportament d'escriptura estàndard mentre està actiu.
+</div>

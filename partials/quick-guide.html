@@ -1,0 +1,46 @@
+<p style="margin-bottom: 1.5rem;">FonemaLAB és una aplicació web educativa interactiva per treballar la consciència fonològica i l'articulació dels sons del català a l'Educació Infantil (I3, I4 i I5). Tota l'activitat combina la <strong>vista articulatòria animada</strong> (doble vista de la boca: de costat amb la llengua i el paladar, i de cara amb els llavis), la <strong>fitxa fonètica</strong> i l'<strong>àudio</strong> del so corresponent, amb indicadors d'aire oral, aire nasal i sonoritat (la gola vibra o no). Funciona completament sense connexió a internet un cop carregada, sense anuncis ni finestres emergents, i està pensada per a pissarres digitals tàctils, tauletes i ordinadors d'aula.</p>
+
+<div class="stage-block mode-so">
+  <h3>🔊 Mode 1 — So i Combinació</h3>
+  <p class="stage-desc">És el mode principal per explorar els sons del català. La part dreta de la pantalla presenta quatre famílies de botons; en premer un botó (o una tecla), la boca de l'esquerra s'anima fins a la posició d'articulació del so i la fitxa de la dreta mostra la informació completa.</p>
+  <ul class="app-list">
+    <li><strong>Vocals (A, E, I, O, U):</strong> mostren l'obertura de la mandíbula, la posició de la llengua i l'arrodoniment dels llavis. La fitxa indica el punt d'articulació (central, anterior o posterior) i el mode (oberta, mitjana o tancada). En absència de veu natural instal·lada, es generen amb una síntesi formàntica suau, amb vibrato lleu, que sona humana i no robòtica.</li>
+    <li><strong>Consonants simples (P, B, M, T, D, N, L, S, F, C/K, G, R, V, Z, X, J):</strong> inclouen oclusives (P, T, C/K, B, D, G), nasals (M, N), fricatives (F, S, Z, X, J), laterals (L) i vibrants (R, V). Cada fitxa detalla el punt (bilabial, dental, alveolar, palatal o velar), el mode, la sonoritat (sonora o sorda) i la ressonància (oral o nasal). Els sons es generen de manera acústica natural: les oclusives tenen una oclusió silenciosa seguida d'una explosió suau amb aspiració, les fricatives sonen com un buf d'aire continu, les nasals com un murmur («mmm») i les vibrants com un toc o un tremolor rítmic.</li>
+    <li><strong>Dígrafs catalans (NY, LL, RR, SS, TX, IX, QU, GU):</strong> combinacions de dues lletres que representen un sol so. Es poden triar amb un clic o escrivint les dues lletres seguides al teclat (per exemple, <kbd>n</kbd> + <kbd>y</kbd> per a NY); mentre s'escriu la primera lletra, la pantalla mostra un avís amb la lletra acumulada. El dígraf TX reprodueix l'africada completa (oclusió més fricativa encadenada) i RR reprodueix la vibrant múltiple amb tremolor rítmic d'uns 24 Hz, com el motor d'una moto.</li>
+    <li><strong>Grups consonàntics (PL, BL, PR, BR, TR, DR, CL, GL):</strong> es treballen com a transicions encadenades: la boca anima primer la posició de la primera consonant i, tot seguit, la de la segona (per exemple, Bilabial → Alveolar per a PL). La fitxa mostra la transició completa, la sonoritat del grup i el consell articulatori, i l'àudio encadena els dos sons amb un lleu solapament perquè es sentin fluides i naturals.</li>
+  </ul>
+</div>
+
+<div class="stage-block mode-paraules">
+  <h3>🔤 Mode 2 — Paraules completes</h3>
+  <p class="stage-desc">Aquest mode descomposa qualsevol paraula en català en la seva seqüència de sons, ideal per treballar pas a pas amb el grup a la pissarra.</p>
+  <ul class="app-list">
+    <li><strong>Preparar la paraula:</strong> el docent escriu la paraula al camp de text (màxim 20 caràcters) i prem el botó «Preparar»: el tokenitzador agrupa automàticament els dígrafs (a LLUNA hi surten LL, U, N i A) i genera una fila de fitxes interactives, amb el comptador «So X / Y».</li>
+    <li><strong>Reproduir tot:</strong> pronuncia la paraula sencera amb la veu catalana i, tot seguit, recorre la seqüència de sons pas a pas, animant la boca per a cada fonema.</li>
+    <li><strong>Pas a pas manual:</strong> amb «Següent» (tecla Espai) s'avança so a so, i cada fitxa de la seqüència es pot tocar directament per saltar-hi. Sota la seqüència apareix el consell articulatori del so actiu.</li>
+    <li><strong>Paraules d'exemple:</strong> es poden triar 10 paraules ja preparades (LLUNA, PLUJA, CASA, SOL, POMA, ARBRE, MUNTANYA, CLAU, BLAU, XOCOLATA).</li>
+    <li><strong>Velocitat d'animació:</strong> cinc nivells ajustables, de Molt lent (1,4 segons per so) a Molt ràpida (0,18 segons).</li>
+  </ul>
+</div>
+
+<div class="stage-block veu">
+  <h3>🗣️ Novetats, veu catalana i solució de problemes</h3>
+  <p class="stage-desc">L'aplicació fa servir les veus instal·lades al dispositiu o al navegador. La capçalera mostra sempre l'estat de la veu amb un indicador de quatre estats:</p>
+  <ul class="app-list">
+    <li><strong>«Veu natural ca-ES» o «Veu catalana activa»:</strong> tot funciona correctament.</li>
+    <li><strong>«Veu sintètica (ca-ES no detectada)»:</strong> cal instal·lar la veu catalana al dispositiu.</li>
+    <li><strong>«Sense síntesi de veu»:</strong> el navegador no és compatible; feu servir Edge, Chrome o Safari actualitzats.</li>
+    <li><strong>Com instal·lar la veu catalana:</strong> a Windows 11, Configuració &gt; Hora i idioma &gt; Veu &gt; Administra les veus &gt; Afegeix veus i trieu Català (la veu s'anomena Herena). A macOS, Configuració del Sistema &gt; Accessibilitat &gt; Contingut llegit, descarregueu una veu catalana (per exemple, Montse). A Android, actualitzeu Serveis de veu de Google i descarregueu les dades de veu catalanes a Configuració &gt; Accessibilitat &gt; Sortida de text a veu. A iPhone i iPad, Configuració &gt; Accessibilitat &gt; Contingut llegit &gt; Veus &gt; Català.</li>
+    <li><strong>Un cop instal·lada la veu:</strong> tanqueu totes les finestres del navegador i torneu a obrir l'aplicació. Si no hi ha cap veu catalana disponible, els sons consonàntics continuen funcionant, perquè es generen amb la Web Audio API i no depenen de la veu instal·lada.</li>
+  </ul>
+</div>
+
+<div class="stage-block recomanacions">
+  <h3>✅ Recomanacions d'ús i avís pedagògic</h3>
+  <p class="stage-desc">Petits consells per treure el màxim profit a l'aula i a casa.</p>
+  <ul class="app-list">
+    <li><strong>Pantalla completa:</strong> l'aplicació s'escala automàticament per ocupar tota la pantalla sense barres de desplaçament. Es recomana treballar-hi en pantalla completa (tecla <kbd>F11</kbd>) amb tauleta, ordinador o pissarra digital tàctil: en pantalles estretes passa a una sola columna compacta, i en mòbils el text es veu petit.</li>
+    <li><strong>Accés web immediat:</strong> entreu a <a href="https://evalvgal.github.io/FonemaLAB/" target="_blank" rel="noopener">https://evalvgal.github.io/FonemaLAB/</a>. No cal descarregar cap fitxer ni instal·lar res; si voleu, afegiu l'adreça als preferits del navegador per tornar-hi amb un sol clic. Novetats i manual d'usuari: <a href="https://github.com/evalvgal/FonemaLAB-releases" target="_blank" rel="noopener">FonemaLAB-releases</a>.</li>
+    <li><strong>Avís pedagògic:</strong> les representacions articulatòries són esquemàtiques i orientatives, pensades com a suport visual per a l'aula d'Infantil. No substitueixen el criteri d'un professional de la logopèdia.</li>
+  </ul>
+</div>

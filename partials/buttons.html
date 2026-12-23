@@ -1,0 +1,77 @@
+<div class="filter-bar">
+  <div class="filter-field">
+    <span class="filter-label" id="button-zone-label">Filtra per zona</span>
+    <div class="filter-controls">
+      <details class="multi-select" id="button-zone-filter">
+        <summary aria-labelledby="button-zone-label button-zone-summary">
+          <span class="multi-select-value" id="button-zone-summary">Totes les zones</span>
+        </summary>
+        <div class="multi-select-panel">
+          <!-- Les zones (caselles) es generen a partir de les files de la taula -->
+        </div>
+      </details>
+      <button type="button" class="filter-clear" id="button-zone-clear" hidden>Neteja (0)</button>
+    </div>
+  </div>
+  <div class="filter-chips" id="button-zone-chips" role="group" aria-label="Filtres seleccionats" hidden></div>
+</div>
+
+<h3 style="margin-bottom: 0.75rem;">Botons de la capçalera (tots els modes)</h3>
+<div class="table-responsive">
+  <table class="shortcut-table">
+    <thead>
+      <tr>
+        <th style="width: 28%;">Botó</th>
+        <th>Funció</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="btn-chip">1. So / Combinació</span></td>
+        <td>Activa el <strong>Mode 1</strong>: exploració de vocals, consonants, dígrafs i grups consonàntics.</td>
+      </tr>
+      <tr>
+        <td><span class="btn-chip">2. Paraules completes</span></td>
+        <td>Activa el <strong>Mode 2</strong>: descomposició de paraules en sons pas a pas.</td>
+      </tr>
+      <tr>
+        <td><span class="btn-chip">So activat / So desactivat</span></td>
+        <td>Activa o silencia tot l'àudio de l'aplicació (veu i sons sintetitzats). El text i la icona canvien segons l'estat.</td>
+      </tr>
+      <tr>
+        <td><span class="btn-chip">Indicador d'estat de la veu</span></td>
+        <td>Mostra si hi ha veu catalana disponible: «Veu natural ca-ES», «Veu catalana activa», «Veu sintètica (ca-ES no detectada)» o «Sense síntesi de veu».</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h3 style="margin-bottom: 0.75rem;">Botons per mode</h3>
+<div class="table-responsive">
+  <table class="shortcut-table table-stack" id="buttons-table">
+    <thead>
+      <tr>
+        <th style="width: 24%;">Mode</th>
+        <th style="width: 28%;">Botó</th>
+        <th>Funció</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr data-zona="Mode 1 — So i Combinació"><td data-label="Mode">Mode 1 — So i Combinació</td><td data-label="Botó"><span class="btn-chip">Repetir so</span></td><td data-label="Funció">Torna a reproduir l'àudio de l'últim so seleccionat, sense canviar la vista.</td></tr>
+      <tr data-zona="Mode 1 — So i Combinació"><td data-label="Mode">Mode 1 — So i Combinació</td><td data-label="Botó"><span class="btn-chip">Tornar a repòs</span></td><td data-label="Funció">Deixa la boca en la posició de repòs i neteja la fitxa de la pantalla ([ repòs ]).</td></tr>
+      <tr data-zona="Mode 1 — So i Combinació"><td data-label="Mode">Mode 1 — So i Combinació</td><td data-label="Botó"><span class="btn-chip">Botons de so (Vocals, Consonants simples, Dígrafs catalans i Grups consonàntics)</span></td><td data-label="Funció">Reprodueixen el so i animen la boca fins a la posició d'articulació corresponent; el botó actiu queda destacat.</td></tr>
+
+      <tr data-zona="Mode 2 — Paraules completes"><td data-label="Mode">Mode 2 — Paraules completes</td><td data-label="Botó"><span class="btn-chip">Preparar ✨</span></td><td data-label="Funció">Analitza la paraula escrita al camp de text i genera la fila de fitxes amb la seqüència de sons (dígrafs agrupats automàticament).</td></tr>
+      <tr data-zona="Mode 2 — Paraules completes"><td data-label="Mode">Mode 2 — Paraules completes</td><td data-label="Botó"><span class="btn-chip">Paraules d'exemple (LLUNA, PLUJA, CASA, SOL, POMA, ARBRE, MUNTANYA, CLAU, BLAU, XOCOLATA)</span></td><td data-label="Funció">Carreguen la paraula, generen la seqüència i en reprodueixen la pronunciació completa de cop.</td></tr>
+      <tr data-zona="Mode 2 — Paraules completes"><td data-label="Mode">Mode 2 — Paraules completes</td><td data-label="Botó"><span class="btn-chip">Fitxes de la seqüència de sons</span></td><td data-label="Funció">Mostren cada so de la paraula; en tocar-ne una, la boca s'anima i sona aquell fonema. La fitxa activa queda destacada amb el comptador «So X / Y».</td></tr>
+      <tr data-zona="Mode 2 — Paraules completes"><td data-label="Mode">Mode 2 — Paraules completes</td><td data-label="Botó"><span class="btn-chip">Reproduir tot</span></td><td data-label="Funció">Pronuncia la paraula sencera amb la veu catalana i tot seguit recorre tots els sons de la seqüència automàticament.</td></tr>
+      <tr data-zona="Mode 2 — Paraules completes"><td data-label="Mode">Mode 2 — Paraules completes</td><td data-label="Botó"><span class="btn-chip">Següent (Espai)</span></td><td data-label="Funció">Avança al so següent de la seqüència pas a pas; en arribar al final, torna a l'inici.</td></tr>
+      <tr data-zona="Mode 2 — Paraules completes"><td data-label="Mode">Mode 2 — Paraules completes</td><td data-label="Botó"><span class="btn-chip">Reiniciar</span></td><td data-label="Funció">Torna a preparar la paraula actual: neteja la fitxa activa i deixa la seqüència al principi.</td></tr>
+      <tr data-zona="Mode 2 — Paraules completes"><td data-label="Mode">Mode 2 — Paraules completes</td><td data-label="Botó"><span class="btn-chip">Velocitat d'animació (Molt lent, Lent, Normal, Ràpida, Molt ràpida)</span></td><td data-label="Funció">Ajusta el ritme del pas a pas automàtic: de 1,4 segons per so (Molt lent) a 0,18 segons (Molt ràpida). El nivell actiu queda destacat.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="note">
+  <strong>Peu de pàgina:</strong> mostra sempre la versió de l'aplicació amb el nom de l'autora (v1.0.0-Alpha.1 · Eva Valverde Galcerán) i la resolució de pantalla detectada.
+</div>

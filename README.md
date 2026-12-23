@@ -1,2 +1,2 @@
 # FonemaLAB-releases
-Pàgina de descarrega del manual i dels tags generats
+Portal de descarrega del manual de la aplicació en format web i de publicacions de releases

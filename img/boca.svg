@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Icona de boca esquemàtica per a FonemaLAB -->
+  <defs>
+    <clipPath id="interior">
+      <path d="M12 50 C 24 34, 38 32, 50 39 C 62 32, 76 34, 88 50 C 76 68, 63 73, 50 73 C 37 73, 24 68, 12 50 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Lavis exteriors -->
+  <path d="M8 50 C 19 30, 34 26, 45 35 C 47 37, 53 37, 55 35 C 66 26, 81 30, 92 50 C 81 72, 66 80, 50 80 C 34 80, 19 72, 8 50 Z" fill="#e8556b"/>
+  <!-- Interior de la boca -->
+  <path d="M12 50 C 24 34, 38 32, 50 39 C 62 32, 76 34, 88 50 C 76 68, 63 73, 50 73 C 37 73, 24 68, 12 50 Z" fill="#6b1624"/>
+  <!-- Dents -->
+  <g clip-path="url(#interior)">
+    <rect x="18" y="40" width="64" height="13" rx="6.5" fill="#ffffff"/>
+  </g>
+</svg>
