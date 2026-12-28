@@ -15,6 +15,7 @@ Cal publicar-la tal com està; **no es pot obrir fent doble clic a `index.html`*
       quick-guide.html                  Pestanya «Guia ràpida» (modes, veu catalana i recomanacions)
       keyboard-shortcuts.html           Pestanya «Dreceres de teclat»
       buttons.html                      Pestanya «Botons de FonemaLAB»
+      license.html                      Pestanya «Llicència FonemaLAB» (Apache 2.0)
     Manual/                           PDF del manual (FonemaLAB-v1.0.0-Alpha.pdf)
 
     styles/
@@ -75,6 +76,7 @@ Cal publicar-la tal com està; **no es pot obrir fent doble clic a `index.html`*
 | Afegir un contingut a la guia ràpida      | partials/quick-guide.html                                       |
 | Afegir una drecera de teclat              | partials/keyboard-shortcuts.html (amb data-label a cada cel·la) |
 | Afegir un botó a la taula de botons       | partials/buttons.html (fila amb data-zona; el filtre de zones s'actualitza sol) |
+| Afegir informació legal o de llicència    | partials/license.html (enllaç al LICENSE del repositori FonemaLAB) |
 | Canviar colors                            | styles/base/variables.css                                       |
 | Canviar el repositori de GitHub           | scripts/config.js                                               |
 | Canviar el nom del PDF del manual         | index.html (busca «Manual/»)                                    |
